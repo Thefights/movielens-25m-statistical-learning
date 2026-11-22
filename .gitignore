@@ -1,0 +1,6 @@
+/data/raw/
+/data/processed/
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

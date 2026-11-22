@@ -1,0 +1,53 @@
+{
+  "snapshot": "MovieLens 25M, G02-reviewed CSVs",
+  "chunk_rows": 500000,
+  "gzip_level": 1,
+  "distinct_rating_users": 162541,
+  "distinct_rated_movies": 59047,
+  "rating_timestamp_min_inclusive": 789609600,
+  "rating_timestamp_max_exclusive": 1574380800,
+  "tables": {
+    "movies.csv": {
+      "rows": 62423,
+      "order": ["movieId"],
+      "unique_order_key": true,
+      "schema": {"movieId": "int32", "title": "string", "genres": "string"},
+      "sha256": "c50dea6973e619f9bc1decd4afa3e35358b83a5fb663dac0ec82252a011d023d"
+    },
+    "ratings.csv": {
+      "rows": 25000095,
+      "order": ["userId", "movieId"],
+      "unique_order_key": true,
+      "schema": {"userId": "int32", "movieId": "int32", "rating": "float64", "timestamp": "int64"},
+      "sha256": "9c85525758597dca76e8d98cebb9c13e018c2317b09a0878b6d383179526e385"
+    },
+    "links.csv": {
+      "rows": 62423,
+      "order": ["movieId"],
+      "unique_order_key": true,
+      "schema": {"movieId": "int32", "imdbId": "string", "tmdbId": "string"},
+      "sha256": "dd07bbd9aa8e76d263d8323ddd18ec87b6e00a79a68a5896afe9a737af22322b"
+    },
+    "tags.csv": {
+      "rows": 1093360,
+      "order": ["userId", "movieId"],
+      "unique_order_key": false,
+      "schema": {"userId": "int32", "movieId": "int32", "tag": "string", "timestamp": "int64"},
+      "sha256": "84793c391a8e2a8b93190b5e780f781563a184c413d02ff2104cc2f442e2830a"
+    },
+    "genome-tags.csv": {
+      "rows": 1128,
+      "order": ["tagId"],
+      "unique_order_key": true,
+      "schema": {"tagId": "int32", "tag": "string"},
+      "sha256": "c84bf1e2addbf38432426a2bb2a117a59d76c0873fc875fe8764e92842fd3bfb"
+    },
+    "genome-scores.csv": {
+      "rows": 15584448,
+      "order": ["movieId", "tagId"],
+      "unique_order_key": true,
+      "schema": {"movieId": "int32", "tagId": "int32", "relevance": "float64"},
+      "sha256": "dcee649a8ba5c02b14b5ac5ff34dd27edcf58beff1d902cdf9c114927d1f8f70"
+    }
+  }
+}
