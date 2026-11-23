@@ -21,12 +21,12 @@ Compared with a popularity baseline, how much does a personalised movie recommen
 
 ## Primary Language
 
-R
+Python. The course handbook permits any software and requires a reproducible analysis workflow. The team approved Python on 21 November 2026.
 
 ## Project Structure
 
 - `data/` — raw and processed data
-- `analysis/` — R analysis workflow and reusable functions
+- `analysis/` — Python analysis workflow and reusable functions
 - `figures/` — generated analytical figures
 - `docs/` — project documentation and analytical decisions
 - `report/` — final report files
@@ -38,16 +38,22 @@ See `docs/FOLDER_STRUCTURE_GUIDE.md` for full details.
 
 1. Download MovieLens 25M from the official GroupLens source.
 2. Place the original dataset files in `data/raw/`.
-3. Open the project folder in R or RStudio.
+3. Open the project folder in a Python-capable editor and select the project virtual environment. Install the project dependencies from `requirements.txt` when setting up a new environment.
 4. Follow the documented analysis workflow in `analysis/`.
 5. Save generated processed datasets in `data/processed/`.
 6. Save generated analytical figures in `figures/`.
 
 The exact script execution order will be documented once the analysis workflow is finalised.
 
+## G05 handover
+
+- [Final evaluation protocol and technical appendix](docs/G05_Evaluation_Technical_Appendix.html)
+- [Frozen model configuration](docs/G05_Frozen_Model_Configuration.json)
+- [Aggregate validation and held-out results](docs/G05_Aggregate_Evaluation_Results.json)
+
 ## Important Rules
 
 - Do not manually modify files in `data/raw/`.
 - Use relative paths within the project.
-- All transformations must be reproducible through R code.
+- All transformations must be reproducible from the documented Python workflow.
 - Update `AI_USE.md` whenever generative AI is materially used.

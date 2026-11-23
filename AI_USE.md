@@ -72,9 +72,9 @@ Only material uses should be recorded. Minor wording questions or unrelated chat
 
 ## Phase 6 — Report & Presentation
 
-**Date / Period:**  
-**Tool:**  
-**Purpose:**  
-**Representative Prompt(s):**  
-**AI Contribution:**  
-**How Verified:**  
+**Date / Period:** 23 November 2026, G05 Stage 5  
+**Tool:** OpenAI Codex  
+**Purpose:** Draft the academic G05 section, format the tables and figures, and assemble the reproducibility handover.  
+**Representative Prompt(s):** Use the frozen validation and held-out results to answer the research question, document limitations, and verify the reported numbers.  
+**AI Contribution:** Generated report text, figures, and documentation from the existing verified artifacts.  
+**How Verified:** Checked artifact SHA-256 pins, model settings, counts, metric denominators, reported differences, and bootstrap intervals. The group should review the interpretation before submission.  

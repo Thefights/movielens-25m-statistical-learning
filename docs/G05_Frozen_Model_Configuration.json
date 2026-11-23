@@ -1,0 +1,64 @@
+{
+  "approved_model_code": {
+    "development_preflight.py": "b7ad6055cc8e1ebe6059dc80352d285321e973c416a7c1c1889f6cd74ebee0ad",
+    "evaluation.py": "b3439cceda08f8c5bd840893dc945e91f5fc1dcc11ec506e7b919b53c29c3b0e",
+    "explicit_als.py": "21a9944a4955de3ba37b348e4fce8e13fb32bce76d6e6f305d1c71624918dc93",
+    "option_c_preflight.py": "2a9c2b52968436933cab438cbd002eafffcf0cac998ff6d0d6a16733a71d5ffa",
+    "partitions.py": "d783943c68ca4b7478f73af164c6ccbcfb439ae826b9bf1d8b710ff84812ddb5",
+    "scoring_gate.py": "5515c61085d7f2a8c58aa04b8e80346b44f07612477b58b4f5391e171855245b",
+    "validation_runner.py": "7f1eb1938b60a9432ddec2ee103758a53c631a35488e5ddf265fd24abf3a25fb"
+  },
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261123,
+  "cutoff_utc": "2019-01-01T00:00:00Z",
+  "fit_seed": 20261122,
+  "frozen_utc": "2026-11-23T01:47:10.115487+00:00",
+  "m1_min_overlap": 2,
+  "m2_sweeps": 10,
+  "models": {
+    "M0": {},
+    "M1": {
+      "k": 20,
+      "shrinkage": 0
+    },
+    "M2": {
+      "penalty": 10,
+      "rank": 16
+    }
+  },
+  "selection_rule": "Frozen Stage 3 user-macro Recall@10; smaller size then stronger regularization within 1e-12",
+  "stage3_validation_sha256": "30cce271cc9640b5dd4c6a1ff97dd73e92e115012bbacc447e4ac8ed863f635b",
+  "test_end_exclusive_utc": "2019-11-01T00:00:00Z",
+  "validation": {
+    "M0": {
+      "coverage": 0.006811021875138661,
+      "distinct_recommended": 307,
+      "distinct_tail": 2,
+      "precision_at_10": 0.04046376811594204,
+      "recall_at_10": 0.02285457994328083,
+      "recall_at_20": 0.03596262118726878,
+      "tail_slot_share": 3.702332469455757e-05,
+      "tail_slots": 2
+    },
+    "M1": {
+      "coverage": 0.14063539956515952,
+      "distinct_recommended": 6339,
+      "distinct_tail": 4448,
+      "precision_at_10": 0.010415458937198068,
+      "recall_at_10": 0.005332042907591471,
+      "recall_at_20": 0.011325655894960762,
+      "tail_slot_share": 0.5639948167345428,
+      "tail_slots": 30467
+    },
+    "M2": {
+      "coverage": 0.03827039978701691,
+      "distinct_recommended": 1725,
+      "distinct_tail": 304,
+      "precision_at_10": 0.055826086956521734,
+      "recall_at_10": 0.037005825066219376,
+      "recall_at_20": 0.06123647195660372,
+      "tail_slot_share": 0.31493891151425396,
+      "tail_slots": 17013
+    }
+  }
+}
