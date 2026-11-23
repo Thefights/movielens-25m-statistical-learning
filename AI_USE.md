@@ -78,3 +78,7 @@ Only material uses should be recorded. Minor wording questions or unrelated chat
 **Representative Prompt(s):** Use the frozen validation and held-out results to answer the research question, document limitations, and verify the reported numbers.  
 **AI Contribution:** Generated report text, figures, and documentation from the existing verified artifacts.  
 **How Verified:** Checked artifact SHA-256 pins, model settings, counts, metric denominators, reported differences, and bootstrap intervals. The group should review the interpretation before submission.  
+
+## G06 — Shared recommendation and evaluation protocol
+
+OpenAI Codex assisted with the methodological audit, contract documentation, and synthetic regression tests. Verification used existing aggregate evidence, frozen code digests, and executed tests. No held-out labels or private per-user artifacts were opened, and no G05 evaluation was rerun.

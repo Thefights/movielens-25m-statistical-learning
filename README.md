@@ -51,6 +51,10 @@ The exact script execution order will be documented once the analysis workflow i
 - [Frozen model configuration](docs/G05_Frozen_Model_Configuration.json)
 - [Aggregate validation and held-out results](docs/G05_Aggregate_Evaluation_Results.json)
 
+## G06 handover
+
+- [Shared recommendation and evaluation protocol](docs/G06_Shared_Recommendation_Evaluation_Protocol.md)
+
 ## Important Rules
 
 - Do not manually modify files in `data/raw/`.
