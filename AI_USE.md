@@ -86,3 +86,7 @@ OpenAI Codex assisted with the methodological audit, contract documentation, and
 ## G09 — Metric verification and baseline benchmark
 
 OpenAI Codex assisted with the G06 test-path repair, the independent M0 validation-only verifier, exploratory diagnostics, and the reviewer evidence package. Both G06 test invocations passed. The verifier reconciled every Top-20 list, all five official metrics and the subgroup denominators. It used the approved 2018 validation bundle. No 2019 test access, model retuning, or changes to frozen results occurred.
+
+## G12 — Frozen explicit ALS verification
+
+OpenAI Codex assisted with the source audit, independent objective and ridge-block checks, synthetic M2 ranking fixture, and reviewer evidence package. Verification used synthetic ratings, permitted G05 aggregate evidence, and frozen SHA-256 pins. The reviewer-package replay passed all 16 tests.
