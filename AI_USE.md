@@ -90,3 +90,7 @@ OpenAI Codex assisted with the G06 test-path repair, the independent M0 validati
 ## G12 — Frozen explicit ALS verification
 
 OpenAI Codex assisted with the source audit, independent objective and ridge-block checks, synthetic M2 ranking fixture, and reviewer evidence package. Verification used synthetic ratings, permitted G05 aggregate evidence, and frozen SHA-256 pins. The reviewer-package replay passed all 16 tests.
+
+## G13 — Frozen M2 tuning and diagnostics review
+
+OpenAI Codex assisted with the retrospective aggregate verifier, evidence audit, documentation and reviewer package. The reviewer independently reproduced the selection from six configurations, checked 30 published metric cells and verified the source pins. The review used permitted aggregate evidence and metadata. Model fitting, final-test evaluation and private payloads were outside its scope.
