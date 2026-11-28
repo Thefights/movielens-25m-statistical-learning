@@ -94,3 +94,7 @@ OpenAI Codex assisted with the source audit, independent objective and ridge-blo
 ## G13 — Frozen M2 tuning and diagnostics review
 
 OpenAI Codex assisted with the retrospective aggregate verifier, evidence audit, documentation and reviewer package. The reviewer independently reproduced the selection from six configurations, checked 30 published metric cells and verified the source pins. The review used permitted aggregate evidence and metadata. Model fitting, final-test evaluation and private payloads were outside its scope.
+
+## G14 — Frozen 2019 model comparison
+
+OpenAI Codex assisted with the aggregate reconciliation, report and reviewer package. The review checked the published validation and held-out metrics, recalculated coverage, exposure and baseline-relative changes, and reconciled the frozen interval endpoints. An independent reviewer reproduced the aggregate checks. Model fitting, per-user outcomes and bootstrap replay were outside the review scope.
