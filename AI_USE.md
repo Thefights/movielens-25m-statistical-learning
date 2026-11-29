@@ -98,3 +98,12 @@ OpenAI Codex assisted with the retrospective aggregate verifier, evidence audit,
 ## G14 — Frozen 2019 model comparison
 
 OpenAI Codex assisted with the aggregate reconciliation, report and reviewer package. The review checked the published validation and held-out metrics, recalculated coverage, exposure and baseline-relative changes, and reconciled the frozen interval endpoints. An independent reviewer reproduced the aggregate checks. Model fitting, per-user outcomes and bootstrap replay were outside the review scope.
+
+## G02 and G08 — Reproducible checks
+
+**Period:** 18–25 November 2026, with repository integration on 29 November 2026.  
+**Tool:** ChatGPT Work Mode / OpenAI Codex.  
+**Purpose:** Audit MovieLens 25M, independently verify the popularity baseline, and document how to rerun the accepted work.  
+**Representative prompts:** Run the G02 audit, verify G08 against the approved criteria, and publish the reusable outputs to the team repository.  
+**AI contribution:** Drafted and verified audit, acquisition, benchmark, and baseline verification scripts. Selected the reviewed files for the repository and documented their invocation.  
+**How verified:** Full-data G02 audit and independent checks, G08 synthetic and full-data verification, and SHA-256 comparison with the reviewed source packages. G08 evaluated only the 2018 development cohort.
