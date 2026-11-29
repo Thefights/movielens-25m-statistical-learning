@@ -45,6 +45,10 @@ See `docs/FOLDER_STRUCTURE_GUIDE.md` for full details.
 
 The exact script execution order will be documented once the analysis workflow is finalised.
 
+## G02 and G08 handover
+
+- [Replay the data audit and popularity-baseline verification](docs/G02_G08_Reproduction.md)
+
 ## G05 handover
 
 - [Final evaluation protocol and technical appendix](docs/G05_Evaluation_Technical_Appendix.html)
