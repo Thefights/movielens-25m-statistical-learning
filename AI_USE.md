@@ -107,3 +107,11 @@ OpenAI Codex assisted with the aggregate reconciliation, report and reviewer pac
 **Representative prompts:** Run the G02 audit, verify G08 against the approved criteria, and publish the reusable outputs to the team repository.  
 **AI contribution:** Drafted and verified audit, acquisition, benchmark, and baseline verification scripts. Selected the reviewed files for the repository and documented their invocation.  
 **How verified:** Full-data G02 audit and independent checks, G08 synthetic and full-data verification, and SHA-256 comparison with the reviewed source packages. G08 evaluated only the 2018 development cohort.
+
+## G10 — Frozen neighbourhood recommender verification
+
+**Date:** 29 November 2026, Singapore time.  
+**Tool:** ChatGPT Work Mode / OpenAI Codex.  
+**Purpose and representative prompt:** Verify the frozen G10 M1 implementation and prepare reproducible evidence for review.  
+**Contribution:** Checked the frozen configuration and Handbook, drafted synthetic tests and reviewed archived feasibility evidence.  
+**Verification:** All seven archived module hashes matched the freeze. Eight synthetic tests passed against the archived source and against the team GitHub source. The original Option C payload and 2018 M1 timing log were unavailable. No new full-data run used protected labels.
