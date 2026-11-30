@@ -1,0 +1,4 @@
+# Preserve checkout bytes for artifacts whose SHA-256 is pinned by G05.
+analysis/g05_recommender_evaluation/*.py -text
+docs/G05_Frozen_Model_Configuration.json -text
+docs/G05_Aggregate_Evaluation_Results.json -text

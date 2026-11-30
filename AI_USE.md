@@ -115,3 +115,11 @@ OpenAI Codex assisted with the aggregate reconciliation, report and reviewer pac
 **Purpose and representative prompt:** Verify the frozen G10 M1 implementation and prepare reproducible evidence for review.  
 **Contribution:** Checked the frozen configuration and Handbook, drafted synthetic tests and reviewed archived feasibility evidence.  
 **Verification:** All seven archived module hashes matched the freeze. Eight synthetic tests passed against the archived source and against the team GitHub source. The original Option C payload and 2018 M1 timing log were unavailable. No new full-data run used protected labels.
+
+## Local reproduction handoff
+
+- **Date:** 30 November 2026 (Singapore time)
+- **Tool:** OpenAI Codex
+- **Purpose and representative prompt:** Resolve team handoff and reproduction issues before studying the project.
+- **Material contribution:** Consolidated execution instructions, carried forward the approved EDA script and documented the internal protocol-test replay, and restored the model source byte pins. The published aggregate remained at its existing byte revision.
+- **Verification:** Compared the proposed files with the reviewed archives and reran the protocol and model smoke tests. The guide records the scope of aggregate verification and lists the controlled inputs required for a complete historical replay.

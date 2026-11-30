@@ -18,11 +18,11 @@ python analysis/g02_data_audit/benchmark_io.py --raw "$RAW" --out "$work_dir/g02
 
 The audit checks all six source files, verifies that their input hashes stay stable, and records findings and resource measurements. The independent verifier checks the generated facts against the raw data. The optional loading benchmark measures CSV loading. Performance depends on the machine. The audit uses a 7.5 GiB RSS and 30-minute ceiling and uses Linux resource measurements. Run output stays in the working directory, which can contain local diagnostic extracts.
 
-The accepted audit report, detailed findings and archived measurements are in [G02 evidence](https://drive.google.com/drive/folders/1R98ogb_dBgx040OqKTiiL-Un5UU_0P4d).
+The accepted audit report, detailed findings and archived measurements are linked from G02 on the team task board.
 
 ## G08 · Popularity-baseline verification
 
-Use the locally generated G03 `ratings.csv.gz`. Follow the [G03 instructions](https://drive.google.com/drive/folders/1IR1SfCU68h--udDgO3zG3cNNpwx0ydo5) or run `python analysis/preprocessing/build_g03.py --raw /path/to/ml-25m --out /path/to/new_g03`. G08 checks the checksum of the underlying CSV. The G08 verifier imports the shared G05 evaluation module and checks its exact SHA-256.
+Use the locally generated G03 `ratings.csv.gz`. Follow the G03 instructions linked in the team task board or run `python analysis/preprocessing/build_g03.py --raw /path/to/ml-25m --out /path/to/new_g03`. G08 checks the checksum of the underlying CSV. The G08 verifier imports the shared G05 evaluation module and checks its exact SHA-256.
 
 The first command runs the synthetic fixture. The second compares the fitting counts, rank order and every Top-20 list with independent calculations using the 2018 validation cohort. It records aggregate counts and a ranking digest.
 
@@ -32,4 +32,4 @@ PYTHONPATH=. python tests/verify_g08.py
 PYTHONPATH=. python tests/verify_g08.py /path/to/g03/ratings.csv.gz --out /path/to/new_g08_verification.json
 ```
 
-The review used NumPy 2.3.5. Install that version in a dedicated verification environment if needed. The accepted result matched counts and ranks for 45,074 films and the Top-20 lists for all 5,402 eligible users. The [G08 evidence package](https://drive.google.com/file/d/1rLcaGx5aqYnFYwmWkEbU1PjWXBS4OKyy/view) records the original verification, source pins, and observed resource use.
+The review used NumPy 2.3.5. Install that version in a dedicated verification environment if needed. The accepted result matched counts and ranks for 45,074 films and the Top-20 lists for all 5,402 eligible users. The G08 evidence package linked from the team task board records the original verification, source pins, and observed resource use.
