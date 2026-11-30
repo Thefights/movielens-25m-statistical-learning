@@ -34,16 +34,9 @@ Python. The course handbook permits any software and requires a reproducible ana
 
 See `docs/FOLDER_STRUCTURE_GUIDE.md` for full details.
 
-## How to Run
+## How to run
 
-1. Download MovieLens 25M from the official GroupLens source.
-2. Place the original dataset files in `data/raw/`.
-3. Open the project folder in a Python-capable editor and select the project virtual environment. Install the project dependencies from `requirements.txt` when setting up a new environment.
-4. Follow the documented analysis workflow in `analysis/`.
-5. Save generated processed datasets in `data/processed/`.
-6. Save generated analytical figures in `figures/`.
-
-The exact script execution order will be documented once the analysis workflow is finalised.
+Use the [local reproduction guide](docs/REPRODUCE.md) for the ordered commands, expected checks and locations of the frozen evidence.
 
 ## G02 and G08 handover
 
